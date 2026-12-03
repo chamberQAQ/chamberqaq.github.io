@@ -8,7 +8,7 @@ main:
     # Add public PDF, code, and project-page URLs when available.
 
   - title: "BEST: Benchmarking Efficiency in Space and Time for LLM-Generated Code"
-    authors: "Aocheng Shen*, <strong>Boyu Zhang*</strong>, Jiaze Li*, Ruixuan Ma*, Qiankun Zhang, Jing Wang, Bin Yuan, Shenghao Liu, Xianjun Deng"
+    authors: "Aocheng Shen*, <strong>Boyu Zhang*</strong>, Jiaze Li, Ruixuan Ma, Qiankun Zhang, Jing Wang, Bin Yuan, Shenghao Liu, Xianjun Deng"
     conference_short: "ICML 2026"
     conference: "International Conference on Machine Learning <strong>(ICML)</strong>, 2026."
     pdf: https://raw.githubusercontent.com/mlresearch/v306/main/assets/shen26ac/shen26ac.pdf
