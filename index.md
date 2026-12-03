@@ -20,6 +20,6 @@ My research focuses on generative AI, particularly **image and video generation*
 
 ## Education
 
-- **Huazhong University of Science and Technology**, Ph.D. student in Network and Information Security, 2024–Present.
-- **Huazhong University of Science and Technology**, Master student in Cyberspace Security, 2022–2024.
-- **Huazhong University of Science and Technology**, Bachelor’s degree in Information Security, 2018–2022.
+- **HUST**, Ph.D. student in Network and Information Security, 2024–Present.
+- **HUST**, Master student in Cyberspace Security, 2022–2024.
+- **HUST**, Bachelor’s degree in Information Security, 2018–2022.
