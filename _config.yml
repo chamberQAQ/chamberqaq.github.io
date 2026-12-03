@@ -1,0 +1,43 @@
+# Boyu Zhang — Minimal Light academic homepage
+# Original theme: https://github.com/yaoyao-liu/minimal-light
+
+title: "Boyu Zhang (张伯瑜)"
+position: Ph.D. Student
+affiliation: Huazhong University of Science and Technology
+affiliation_link: https://english.hust.edu.cn/
+email: boyu (at) hust.edu.cn
+
+# Set your actual site URL after deployment.
+# canonical: https://YOUR-USERNAME.github.io/
+lang: en-US
+keywords: "Boyu Zhang, HUST, diffusion models, video generation, video world models, online algorithms"
+description: "Academic homepage of Boyu Zhang, a Ph.D. student at HUST working on generative AI."
+
+# Uncomment and replace these with your actual public links.
+# google_scholar: https://scholar.google.com/citations?user=YOUR-ID
+# github_link: https://github.com/YOUR-USERNAME
+# cv_link: ./assets/files/cv.pdf
+
+# Placeholder monogram; replace avatar.png with your own photo.
+avatar: ./assets/img/avatar.png
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+enable_footnote: true
+auto_dark_mode: true
+font: "Serif"
+
+remote_theme: yaoyao-liu/minimal-light
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - README_zh_Hans.md
+  - README_zh_Hant.md
+  - README_de.md
+  - LICENSE
+  - minimal-light.gemspec
+  - html_source_file/
