@@ -1,0 +1,24 @@
+# First/co-first-author papers. All image fields are optional.
+# Add a real paper teaser later, e.g. image: ./assets/img/pace.png
+main:
+  - title: "Controlling the Pace: Training-Free Temporal Speed Control in Video Diffusion"
+    authors: "<strong>Boyu Zhang</strong>, Ruixuan Ma, Qiankun Zhang, Jing Wang, Bin Yuan"
+    conference_short: "AAAI 2027"
+    conference: "AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027."
+    # Add public PDF, code, and project-page URLs when available.
+
+  - title: "BEST: Benchmarking Efficiency in Space and Time for LLM-Generated Code"
+    authors: "Aocheng Shen*, <strong>Boyu Zhang*</strong>, Jiaze Li*, Ruixuan Ma*, Qiankun Zhang, Jing Wang, Bin Yuan, Shenghao Liu, Xianjun Deng"
+    conference_short: "ICML 2026"
+    conference: "International Conference on Machine Learning <strong>(ICML)</strong>, 2026."
+    pdf: https://raw.githubusercontent.com/mlresearch/v306/main/assets/shen26ac/shen26ac.pdf
+    code: https://github.com/kmsgk0/BEST
+    page: https://best.xwysyy.com/
+    bibtex: ./assets/bib/best.bib
+
+  - title: "DiMa: Understanding the Hardness of Online Matching Problems via Diffusion Models"
+    authors: "<strong>Boyu Zhang</strong>, Aocheng Shen, Bing Liu, Qiankun Zhang, Bin Yuan, Jing Wang, Shenghao Liu, Xianjun Deng"
+    conference_short: "ICML 2025"
+    conference: "International Conference on Machine Learning <strong>(ICML)</strong>, 2025."
+    pdf: https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25bp/zhang25bp.pdf
+    bibtex: ./assets/bib/dima.bib
